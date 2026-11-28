@@ -1,6 +1,7 @@
 
 # Solving Olympiad Geometry without Human Demonstrations
 
+[ **English** | [中文](README.zh.md) ]
 
 This repository contains the code necessary to
 reproduce DDAR and AlphaGeometry,
